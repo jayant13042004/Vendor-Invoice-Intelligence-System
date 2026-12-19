@@ -1,7 +1,7 @@
 # Vendor Invoice Intelligence System  
 **Freight Cost Prediction & Invoice Risk Flagging**
 
-(Live Working Link)[https://vendor-invoice-intelligence-system-yyefxmbjiu2drq7ycjvzxr.streamlit.app/]
+[Live Working Link][https://vendor-invoice-intelligence-system-yyefxmbjiu2drq7ycjvzxr.streamlit.app/]
 
 ## 📌 Table of Contents
 - <a href="#project-overview">Project Overview</a>
